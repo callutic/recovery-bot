@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recovery — Путь к свободе</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#0a0f1e; --card:#1a2236; --accent:#4f9cf9; --accent2:#7c6df0;
+    --text:#e8eaf0; --muted:#8896b3; --border:rgba(79,156,249,0.15);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
+  .hero{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px;z-index:1}
+  .orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.25;pointer-events:none}
+  .orb1{width:500px;height:500px;background:var(--accent2);top:-120px;left:-180px}
+  .orb2{width:400px;height:400px;background:var(--accent);bottom:-100px;right:-120px}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(79,156,249,.1);border:1px solid var(--border);border-radius:100px;padding:8px 20px;font-size:13px;color:var(--accent);margin-bottom:32px;letter-spacing:.05em}
+  .badge::before{content:'●';font-size:8px;animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+  h1{font-family:'Playfair Display',serif;font-size:clamp(42px,8vw,88px);font-weight:900;line-height:1.05;margin-bottom:24px;background:linear-gradient(135deg,#fff 0%,var(--accent) 50%,var(--accent2) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+  .subtitle{font-size:clamp(16px,2.5vw,20px);color:var(--muted);max-width:520px;line-height:1.7;margin-bottom:48px;font-weight:300}
+  .cta{display:inline-flex;align-items:center;gap:12px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;text-decoration:none;padding:18px 40px;border-radius:100px;font-size:17px;font-weight:500;box-shadow:0 0 40px rgba(79,156,249,.4);transition:transform .2s,box-shadow .2s}
+  .cta:hover{transform:translateY(-2px);box-shadow:0 0 60px rgba(79,156,249,.6)}
+  .stats{display:flex;gap:48px;margin-top:64px;flex-wrap:wrap;justify-content:center}
+  .stat-num{font-family:'Playfair Display',serif;font-size:36px;font-weight:700;color:var(--accent)}
+  .stat-label{font-size:13px;color:var(--muted);margin-top:4px}
+  .section{padding:100px 20px;max-width:1100px;margin:0 auto}
+  .sec-title{font-family:'Playfair Display',serif;font-size:clamp(28px,5vw,44px);text-align:center;margin-bottom:60px;font-weight:700}
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+  .feat{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:36px 28px;transition:transform .2s,border-color .2s}
+  .feat:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .feat-icon{font-size:40px;margin-bottom:20px}
+  .feat-title{font-size:19px;font-weight:600;margin-bottom:12px}
+  .feat-desc{color:var(--muted);line-height:1.6;font-size:15px}
+  .addictions{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:600px;margin:0 auto}
+  .add-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px;text-align:center;font-size:18px;font-weight:500}
+  footer{text-align:center;padding:40px 20px;color:var(--muted);font-size:14px;border-top:1px solid var(--border)}
+  @media(max-width:600px){.stats{gap:32px}.addictions{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="badge">Твой путь к свободе начинается здесь</div>
+  <h1>Recovery</h1>
+  <p class="subtitle">Поддержка и отслеживание прогресса в борьбе с зависимостью. Каждый день — шаг к лучшей версии себя.</p>
+  <a href="https://t.me/netzavis_bot" class="cta">💬 Открыть бота в Telegram</a>
+  <div class="stats">
+    <div class="stat"><div class="stat-num">∞</div><div class="stat-label">Дней поддержки</div></div>
+    <div class="stat"><div class="stat-num">24/7</div><div class="stat-label">Бот всегда рядом</div></div>
+    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Конфиденциально</div></div>
+  </div>
+</section>
+
+<div class="section">
+  <h2 class="sec-title">Для кого этот бот</h2>
+  <div class="addictions">
+    <div class="add-card">🍺<br>Алкоголь</div>
+    <div class="add-card">🚬<br>Курение</div>
+    <div class="add-card">💊<br>Наркотики</div>
+    <div class="add-card">🎰<br>Игровая зависимость</div>
+  </div>
+</div>
+
+<div class="section" style="padding-top:0">
+  <h2 class="sec-title">Что умеет бот</h2>
+  <div class="features">
+    <div class="feat">
+      <div class="feat-icon">📊</div>
+      <div class="feat-title">Счётчик трезвости</div>
+      <div class="feat-desc">Каждый день на счету. Отслеживай прогресс и получай значки за достижения — 7 дней, месяц, год и дальше.</div>
+    </div>
+    <div class="feat">
+      <div class="feat-icon">📖</div>
+      <div class="feat-title">Дневник записей</div>
+      <div class="feat-desc">Безопасное место для мыслей и переживаний. Фиксируй победы и трудные моменты — это реально помогает.</div>
+    </div>
+    <div class="feat">
+      <div class="feat-icon">🌐</div>
+      <div class="feat-title">Личный кабинет</div>
+      <div class="feat-desc">Полная история прогресса, все достижения и записи дневника — на одной красивой странице.</div>
+    </div>
+    <div class="feat">
+      <div class="feat-icon">🔒</div>
+      <div class="feat-title">Полная приватность</div>
+      <div class="feat-desc">Уникальная ссылка без логина и пароля. Никакой регистрации на сайте — только ты и твой прогресс.</div>
+    </div>
+  </div>
+</div>
+
+<footer>Recovery Bot — поддержка на каждом шагу пути к свободе</footer>
+</body>
+</html>
